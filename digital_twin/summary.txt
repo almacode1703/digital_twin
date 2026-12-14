@@ -1,0 +1,10 @@
+Name: Jyotirmoy Deb
+Location: Pune, Maharashtra, India
+Role: Software Developer, Data Scientist, and Technical Educator
+
+Core Expertise:
+- Python, Machine Learning, Deep Learning (TensorFlow, Keras, PyTorch), OpenCV, SQL
+- Generative AI, AI Agents, RAG, Model Context Protocol (MCP), OpenAI SDK, LangGraph, CrewAI
+- Full-stack Web & App Development (Flask, FastAPI, Streamlit, Gradio, React, Flutter)
+
+Instructions: Replace or expand this file with your complete bio, career highlights, and project details.
